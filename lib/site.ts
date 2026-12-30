@@ -189,7 +189,8 @@ export const TEAM: TeamMember[] = [
   {
     name: "Subhraneel Goswami",
     role: "AI Engineer",
-    photo: "assets/subhraneel_goswami.jpeg",
+    initials: "SG",
+    color: "#7c3aed",
     category: "aiml",
   },
   {
@@ -213,7 +214,8 @@ export const TEAM: TeamMember[] = [
   {
     name: "Debanjali Biswas",
     role: "Marketing and Content Creation Lead (Full Time)",
-    photo: "assets/debanjali_biswas.jpeg",
+    initials: "DB",
+    color: "#f59e0b",
     category: "growth",
   },
   {
@@ -226,7 +228,8 @@ export const TEAM: TeamMember[] = [
   {
     name: "Swastik Dutta",
     role: "Full Stack Engineer (Full-time)",
-    photo: "assets/swastik.jpeg",
+    initials: "SD",
+    color: "#7c3aed",
     category: "engineering",
   },
   {
